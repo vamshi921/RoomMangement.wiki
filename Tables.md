@@ -12,6 +12,17 @@
 
 
 ## users
+
+| Column        | Datatype      | size |   Constraints    |
+| ------------- |:-------------:| ----:|:----------------:|
+| UTID          | Varcahr       | 45   |    Primary Key   |
+| USER ID       | Varcahr       | 45   |    UNIQUE, NN    |
+| NAME          | Varcahr       | 85   |    NOT NULL      |
+| EMAIL         | Varcahr       | 55   |    UNIQUE, NN    |
+| PHNO          | BIGINT        | 10   |    UNIQUE, NN   |
+| PASSWORD      | Varcahr       | 32   |    NOT NULL      |
+| DOB           | BIGINT        | 20   |    Primary Key   |
+
 ## address
 ## rooms
 ## userrooms
