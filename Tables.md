@@ -21,7 +21,7 @@
 | EMAIL         | Varcahr       | 55   |    UNIQUE, NN    |
 | PHNO          | BIGINT        | 10   |    UNIQUE, NN   |
 | PASSWORD      | Varcahr       | 32   |    NOT NULL      |
-| DOB           | BIGINT        | 20   |    Primary Key   |
+| DOB           | BIGINT        | 20   |       |
 
 ## address
 ## rooms
