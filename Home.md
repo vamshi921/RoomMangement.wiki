@@ -7,11 +7,17 @@ User will create a room in the portal(he will become the admin for the room). He
 
 Actions : 
    Register Room 
+
    Add Room Address
+
    Add Users
+
    Login User
+
    Add Expenditure
+
    Generate month bill
+
    Share the expenditure among the members
 
 
