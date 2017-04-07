@@ -24,6 +24,17 @@
 | DOB           | BIGINT        | 20   |       |
 
 ## address
+| Column        | Datatype      | size |   Constraints    |
+| ------------- |:-------------:| ----:|:----------------:|
+| ATID          | Varchar       | 45   |    Primary Key   |
+| ADDRESSREF    | Varchar       | 45   |    UNIQUE,FOREGIN KEY|
+| HNO           | Varchar       | 55   |    NOT NULL      |
+| ADDRESS1      | Varchar       | 100  |    NOT NULL       |
+| ADDERSS2      | Varchar       | 100  |                  |
+| CITY          | Varchar       | 45   |    NOT NULL      |
+| STATE         | Varchar       | 45   |    NOT NULL       |
+| PINCODE       | INT           | 06   |    NOT NULL       |
+
 ## rooms
 ## userrooms
 ## expensecategories
