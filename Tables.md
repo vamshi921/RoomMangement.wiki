@@ -66,6 +66,31 @@
 | ECTID | Varchar       | 45 |   FOREGINKEY(ECTID)    |
 
 ## expenses
+| Column        | Datatype      | size |   Constraints    |
+| ------------- |:-------------:| ----:|:----------------:|
+| EXPENSETID        | Varchar       | 45   |    Primary Key   |
+| TAGNAME        | Varchar       | 45   |    UNIQUE, NOT NULL|   
+| TIMESTAMP       | BIGINT(20)       | 45   | NOT NULL  |
+| PLACE | Varchar       | 45 |   NOT NULL    |
+| PAIDBY | Varchar       | 45 |   NOT NULL    |
+| ECTID | Varchar       | 45 |  NOT NULL, FOREGINKEY(ECTID)    |
+| ETID | Varchar       | 45 |   NOT NULL, FOREGINKEY(ECTID)   |
+
+
 ## expensereports
+| ------------- |:-------------:| ----:|:----------------:|
+| REPORTID        | Varchar       | 45   |    Primary Key   |
+| FROMTIME        | BIGINT        | 45   |    UNIQUE, NOT NULL|   
+| TOTIME          | BIGINT(20)    | 45   | NOT NULL  |
+| TOTALEXPENSE   | BIGINT(20)      | 45 |   NOT NULL    |
+
+
 ## expensereportdetails
+| ------------- |:-------------:| ----:|:----------------:|
+| REPORTID        | Varchar       | 45   |    Primary Key   |
+| UTID            | BIGINT        | 45   |     NOT NULL|   
+| TOTALSPENT    | BIGINT(20)    | 20   | NOT NULL  |
+| SHARE         | BIGINT(20)      | 20 |   NOT NULL    |
+| ADJUSTMENTAMOUNT   | BIGINT(20)      | 20 |   NOT NULL    |
+| ADJUSTMENTPERSONS   | VARCHAR      | 245 | UTID(, separated)     |
 
