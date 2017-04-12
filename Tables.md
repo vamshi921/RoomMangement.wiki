@@ -27,7 +27,7 @@
 | Column        | Datatype      | size |   Constraints    |
 | ------------- |:-------------:| ----:|:----------------:|
 | ATID          | Varchar       | 45   |    Primary Key   |
-| ADDRESSREF    | Varchar       | 45   |    UNIQUE,FOREGIN KEY|
+| ADDRESSREF    | Varchar       | 45   |    UNIQUE,FOREGIN KEY(UTID OR ROOMID)|
 | HNO           | Varchar       | 55   |    NOT NULL      |
 | ADDRESS1      | Varchar       | 100  |    NOT NULL       |
 | ADDERSS2      | Varchar       | 100  |                  |
@@ -36,7 +36,20 @@
 | PINCODE       | INT           | 06   |    NOT NULL       |
 
 ## rooms
+| Column        | Datatype      | size |   Constraints    |
+| ------------- |:-------------:| ----:|:----------------:|
+| ROOMID        | Varchar       | 45   |    Primary Key   |
+| ROOMNAME      | Varchar       | 45   |    UNIQUE|
+| ROOMDESCRIPTION | Varchar       | 55   |    NOT NULL      |
+| CREATEDBY     | Varchar       | 45  |    NOT NULL,FOREGINKEY(UTID) |
 ## userrooms
+| Column        | Datatype      | size |   Constraints    |
+| ------------- |:-------------:| ----:|:----------------:|
+| URTID        | Varchar       | 45   |    Primary Key   |
+| UTID         | Varchar       | 45   |    FOREGINKEY(UTID)|    UNIQUE(UTID,ROOMID)
+| ROOMID       | Varchar       | 45   |    FOREGINKEY(ROOMID)|
+| ROLE | Varchar       | 25  |    NOT NULL      |
+
 ## expensecategories
 ## expensetags
 ## expenses
