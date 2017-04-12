@@ -78,6 +78,7 @@
 
 
 ## expensereports
+| Column        | Datatype      | size |   Constraints    |
 | ------------- |:-------------:| ----:|:----------------:|
 | REPORTID        | Varchar       | 45   |    Primary Key   |
 | FROMTIME        | BIGINT        | 45   |    UNIQUE, NOT NULL|   
