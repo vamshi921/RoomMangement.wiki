@@ -86,6 +86,7 @@
 
 
 ## expensereportdetails
+| Column        | Datatype      | size |   Constraints    |
 | ------------- |:-------------:| ----:|:----------------:|
 | REPORTID        | Varchar       | 45   |    Primary Key   |
 | UTID            | BIGINT        | 45   |     NOT NULL|   
