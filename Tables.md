@@ -51,7 +51,20 @@
 | ROLE | Varchar       | 25  |    NOT NULL      |
 
 ## expensecategories
+| Column        | Datatype      | size |   Constraints    |
+| ------------- |:-------------:| ----:|:----------------:|
+| ECTID        | Varchar       | 45   |    Primary Key   |
+| CATEGORYNAME        | Varchar       | 45   |    UNIQUE, NOT NULL|   
+| DESCRIPTION       | Varchar       | 45   |    |
+| ACCESSREFERENCE | Varchar       | 45  |    NOT NULL(GLOBAL/USERID/ROOMID)      |
 ## expensetags
+| Column        | Datatype      | size |   Constraints    |
+| ------------- |:-------------:| ----:|:----------------:|
+| ETID        | Varchar       | 45   |    Primary Key   |
+| TAGNAME        | Varchar       | 45   |    UNIQUE, NOT NULL|   
+| DESCRIPTION       | Varchar       | 45   |   |
+| ECTID | Varchar       | 45 |   FOREGINKEY(ECTID)    |
+
 ## expenses
 ## expensereports
 ## expensereportdetails
