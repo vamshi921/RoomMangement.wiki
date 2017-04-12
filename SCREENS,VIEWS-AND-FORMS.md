@@ -8,7 +8,7 @@
 7. [Update profile](#updateprofile)
 8. [Change password](#changepassword)
 9. [Add new user](#addnewuser)
-10. [Update New user password](#update new user password)
+10. [Update New user password](#updatenewuserpassword)
 11. [View Expense Cateogies](#viewexpensecategories)
 12. [Create New expense Category](#createnewexpensecategory)
 13. [Update expense Category](#updateexpensecategory)
